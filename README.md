@@ -12,6 +12,8 @@
 
 # Webview Kiosk
 
+> **Unofficial fork (2026-12-17)** of [Webview Kiosk by Tam Nguyen](https://github.com/nktnet1/webview-kiosk), based on v0.26.31. Changes: temporary warehouse display branding and app ID, local homepage, foreground MQTT and per-device command topic. The gateway is a placeholder; set local connection credentials on the device. [Modified source](https://github.com/dlsimple/webview-kiosk) · [AGPL-3.0-or-later](LICENSE). The distribution links below refer to upstream.
+
 > Docs: https://webviewkiosk.nktnet.uk
 
 <div align="center">

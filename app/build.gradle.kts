@@ -31,7 +31,7 @@ android {
     defaultConfig {
         testInstrumentationRunner =
             "uk.nktnet.webviewkiosk.r8.R8RuntimeInstrumentation"
-        applicationId = "uk.nktnet.webviewkiosk"
+        applicationId = "com.vincent.warehousekiosk"
         minSdk = 21
         targetSdk = 37
         versionCode = 146
@@ -122,10 +122,6 @@ android {
     }
 
     buildTypes {
-        getByName("debug") {
-            applicationIdSuffix = ".debug"
-        }
-
         release {
             isMinifyEnabled = true
             isShrinkResources = true

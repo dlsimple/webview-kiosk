@@ -169,6 +169,10 @@ fun SettingsAboutScreen(navController: NavController) {
                 labelRes = R.string.about_source_code_url,
                 value = systemInfo.app.sourceCodeUrl,
             )
+            InfoItem(
+                labelRes = R.string.about_upstream,
+                value = stringResource(R.string.about_upstream_url),
+            )
 
             Spacer(modifier = Modifier.height(20.dp))
 

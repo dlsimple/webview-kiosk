@@ -66,7 +66,7 @@ class UserSettings(val context: Context) {
             getRestrictions,
             prefs,
             UserSettingsKeys.WebContent.HOME_URL,
-            Constants.WEBSITE_URL,
+            "http://${Constants.DISPLAY_GATEWAY}/display/ALL",
         )
     var websiteBlacklist by
         stringPrefOptional(
@@ -829,14 +829,14 @@ class UserSettings(val context: Context) {
             getRestrictions,
             prefs,
             UserSettingsKeys.Mqtt.ENABLED,
-            false,
+            true,
         )
     var mqttUseForegroundService by
         booleanPref(
             getRestrictions,
             prefs,
             UserSettingsKeys.Mqtt.USE_FOREGROUND_SERVICE,
-            false,
+            true,
         )
     var mqttHomeAssistantEnabled by
         booleanPref(
@@ -870,7 +870,7 @@ class UserSettings(val context: Context) {
             getRestrictions,
             prefs,
             UserSettingsKeys.Mqtt.Connection.SERVER_HOST,
-            "127.0.0.1",
+            Constants.DISPLAY_GATEWAY,
         )
     var mqttServerPort by
         intPref(
@@ -1020,7 +1020,7 @@ class UserSettings(val context: Context) {
             getRestrictions,
             prefs,
             UserSettingsKeys.Mqtt.Topics.Subscribe.Command.TOPIC,
-            "wk/command",
+            $$"wk/${USERNAME}/${APP_INSTANCE_ID}/command",
         )
     var mqttSubscribeCommandQos by
         stringEnumPref(
