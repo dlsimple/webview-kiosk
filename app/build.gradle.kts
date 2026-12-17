@@ -31,7 +31,7 @@ android {
     defaultConfig {
         testInstrumentationRunner =
             "uk.nktnet.webviewkiosk.r8.R8RuntimeInstrumentation"
-        applicationId = "com.vincent.warehousekiosk"
+        applicationId = "com.okyema.tcmsm"
         minSdk = 21
         targetSdk = 37
         versionCode = 146

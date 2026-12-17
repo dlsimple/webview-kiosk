@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">仓库大屏</string>
+    <string name="app_name">湖南中药民族药</string>
     <string name="about_upstream">Webview Kiosk · Tam Nguyen (nktnet1) · AGPL-3.0-or-later</string>
     <string name="about_upstream_url" translatable="false">https://github.com/nktnet1/webview-kiosk</string>
 </resources>
